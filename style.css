@@ -1,5 +1,5 @@
 body {
-  font-family: Comic Sans, sans-serif;
+  font-family: "Comic Sans MS", sans-serif;
   background-color: #782ff8;
   color: #ffffff;
   max-width: 1000 px;
@@ -10,16 +10,16 @@ body {
 h1 {
   background-color: #9f2f39;
   color: #9873ff;
-  padding: 10 px 20 px;
-  border-radius: 10 px;
+  padding: 10px 20px;
+  border-radius: 10px;
   text-align: center;
 }
 
 p {
   background-color: #8273ff;
-  padding: 10 px 20 px;
-  border-radius: 10 px;
-  line-height: 10 px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  line-height: 10px;
 }
 
 a {
@@ -33,18 +33,18 @@ a:hover {
 }
 
 table {
-  width: 700 px;
-  border-collapse: 10 px;
-  margin-top: 20 px;
+  width: 700px;
+  border-collapse: 10px;
+  margin-top: 20px;
   background-color: orange;
-  border-radius: 10 px;
-  overflow: 5 px;
+  border-radius: 10px;
+  overflow: 5px;
 }
 
 th, td {
-  padding: 5 px;
+  padding: 5px;
   text-align: center;
-  border-bottom: 20 px;
+  border-bottom: 20px;
 }
 
 th {
@@ -57,7 +57,7 @@ tr:hover {
 }
 
 #show {
-  font-size: 900;
+  font-size: 900px;
   font-weight: bold;
   color: red;
   text-align: center;

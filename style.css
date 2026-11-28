@@ -23,9 +23,9 @@ p {
 }
 
 a {
-  color: #ff33ff;
+  color: ;
   font-weight: 500;
-  text-decoration: ;
+  text-decoration: bold;
 }
 
 a:hover {

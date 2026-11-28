@@ -57,8 +57,8 @@ tr:hover {
 }
 
 #show {
-  font-size: 500px;
+  font-size: 250px;
   font-weight: bold;
   color: red;
-  text-align: center;
+  text-align: left;
 }

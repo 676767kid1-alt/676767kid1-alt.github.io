@@ -1,0 +1,78 @@
+body {
+  font-family: Comic Sans, sans-serif;
+  background-color: #782ff8;
+  color: #ffffff;
+  max-width: 1000 px;
+  margin: 0 auto;
+  padding: 20 px;
+}
+
+h1 {
+  background-color: ;
+  color: ;
+  padding: ;
+  border-radius: ;
+  text-align: ;
+}
+
+p {
+  background-color: ;
+  padding: ;
+  border-radius: ;
+  line-height: ;
+}
+
+a {
+  color: ;
+  font-weight: ;
+  text-decoration: ;
+}
+
+a:hover {
+  text-decoration: ;
+}
+
+.button-group {
+  margin-top: ;
+  display: ;
+  gap: ;
+  flex-wrap: ;
+}
+
+.btn {
+  background-color: ;
+  color: ;
+  padding: ;
+  border-radius: ;
+  text-decoration: ;
+  font-weight: ;
+  display: ;
+}
+
+.btn:hover {
+  background-color: ;
+}
+
+table {
+  width: ;
+  border-collapse: ;
+  margin-top: ;
+  background-color: ;
+  border-radius: ;
+  overflow: ;
+}
+
+th, td {
+  padding: ;
+  text-align: ;
+  border-bottom: ;
+}
+
+th {
+  background-color: ;
+  color: ;
+}
+
+tr:hover {
+  background-color: ;
+}

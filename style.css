@@ -16,20 +16,20 @@ h1 {
 }
 
 p {
-  background-color: ;
-  padding: ;
-  border-radius: ;
-  line-height: ;
+  background-color: #8273ff;
+  padding: 10 px 20 px;
+  border-radius: 10 px;
+  line-height: 10 px;
 }
 
 a {
-  color: ;
-  font-weight: ;
+  color: #ff33ff;
+  font-weight: 500;
   text-decoration: ;
 }
 
 a:hover {
-  text-decoration: ;
+  text-decoration: underline;
 }
 
 .button-group {

@@ -32,47 +32,26 @@ a:hover {
   text-decoration: underline;
 }
 
-.button-group {
-  margin-top: ;
-  display: ;
-  gap: ;
-  flex-wrap: ;
-}
-
-.btn {
-  background-color: ;
-  color: ;
-  padding: ;
-  border-radius: ;
-  text-decoration: ;
-  font-weight: ;
-  display: ;
-}
-
-.btn:hover {
-  background-color: ;
-}
-
 table {
-  width: ;
-  border-collapse: ;
-  margin-top: ;
-  background-color: ;
-  border-radius: ;
-  overflow: ;
+  width: 700 px;
+  border-collapse: 10 px;
+  margin-top: 20 px;
+  background-color: orange;
+  border-radius: 10 px;
+  overflow: 5 px;
 }
 
 th, td {
-  padding: ;
-  text-align: ;
-  border-bottom: ;
+  padding: 5 px;
+  text-align: center;
+  border-bottom: 20 px;
 }
 
 th {
-  background-color: ;
-  color: ;
+  background-color: blue;
+  color: #ffffff;
 }
 
 tr:hover {
-  background-color: ;
+  background-color: red;
 }

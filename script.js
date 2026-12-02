@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const selectElement = document.getElementById("swordSelect");
     const tables = document.querySelectorAll("table"); // all tables on page
 
-    // Map dropdown values to table IDs (no "Sword" in keys)
+    // Mapping dropdown values to table IDs
     const tableMap = {
         norm: "normTable",
         carrot: "carrotTable",
@@ -27,16 +27,38 @@ document.addEventListener("DOMContentLoaded", function() {
     };
 
     selectElement.addEventListener("change", function() {
-        // Hide all tables
-        tables.forEach(table => table.classList.add("hidden"));
+        console.clear(); // clear console for fresh logs
+        console.log("🔍 Dropdown changed");
 
-        // Show only the mapped table
+        // Hide all tables
+        tables.forEach(table => {
+            table.classList.add("hidden");
+            console.log(`Hiding table: ${table.id}`);
+        });
+
         const selectedValue = this.value;
-        if (selectedValue && tableMap[selectedValue]) {
-            const tableToShow = document.getElementById(tableMap[selectedValue]);
-            if (tableToShow) {
-                tableToShow.classList.remove("hidden");
-            }
+        console.log("Selected value:", selectedValue);
+
+        if (!selectedValue) {
+            console.log("⚠ No selection made");
+            return;
         }
+
+        const mappedId = tableMap[selectedValue];
+        console.log("Mapped ID:", mappedId);
+
+        if (!mappedId) {
+            console.log(`❌ No mapping found for "${selectedValue}"`);
+            return;
+        }
+
+        const tableToShow = document.getElementById(mappedId);
+        if (!tableToShow) {
+            console.log(`❌ Table with ID "${mappedId}" not found in HTML`);
+            return;
+        }
+
+        tableToShow.classList.remove("hidden");
+        console.log(`✅ Showing table: ${mappedId}`);
     });
 });

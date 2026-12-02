@@ -12,14 +12,18 @@ function show() {
     }
 }
 
-const selectElement = document.getElementById("swordSelect");
-const tables = document.qeurySelectorAll("table")
+document.addEventListener("DOMContentLoaded", function() {
+    const selectElement = document.getElementById('categorySelect');
+    const tables = document.querySelectorAll('table');
 
-selectElement.addEventListener("change", function() {
-    tables.forEach(table => 
-        table.classList.add("hidden"));
-    const selectedValue = this.value;
-    if (selectedValue) {
-        document.getElementById(selectedValue + "table").classList.remove("hidden");
-    }
+    selectElement.addEventListener('change', function() {
+        tables.forEach(table => table.classList.add('hidden'));
+        const selectedValue = this.value;
+        if (selectedValue) {
+            const tableToShow = document.getElementById(selectedValue + 'Table');
+            if (tableToShow) {
+                tableToShow.classList.remove('hidden');
+            }
+        }
+    });
 });

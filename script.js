@@ -11,3 +11,14 @@ function show() {
         text.style.display = "none";
     }
 }
+
+const selectElement = document.getElementById("swordSelect");
+selectElement.addEventListener("change", function() {
+    document.qeurySelectorAll("table").forEach(table => {
+        table.classList.add("hidden");
+    });
+    const selectedValue = this.value;
+    if (selectedValue) {
+        document.getElementById(selectedValue + "table").classList.remove("hidden");
+    }
+});

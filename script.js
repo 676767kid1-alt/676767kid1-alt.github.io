@@ -13,7 +13,7 @@ function show() {
 }
 
 document.addEventListener("DOMContentLoaded", function() {
-    const selectElement = document.getElementById('categorySelect');
+    const selectElement = document.getElementById('swordSelect');
     const tables = document.querySelectorAll('table');
 
     selectElement.addEventListener('change', function() {

@@ -14,11 +14,11 @@ function show() {
 
 document.addEventListener("DOMContentLoaded", function() {
     const selectElement = document.getElementById("swordSelect");
-    const tables = document.querySelectorAll("#tablesContainer table");
+    const tables = document.querySelectorAll("table"); // all tables on page
 
-    // Map dropdown values to table IDs
+    // Map dropdown values to table IDs (no "Sword" in keys)
     const tableMap = {
-        norm: "normTable",        // dropdown value "sword" → table id "normTable"
+        norm: "normTable",
         carrot: "carrotTable",
         turkey: "turkeyTable",
         coil: "coilTable",
@@ -27,7 +27,10 @@ document.addEventListener("DOMContentLoaded", function() {
     };
 
     selectElement.addEventListener("change", function() {
+        // Hide all tables
         tables.forEach(table => table.classList.add("hidden"));
+
+        // Show only the mapped table
         const selectedValue = this.value;
         if (selectedValue && tableMap[selectedValue]) {
             const tableToShow = document.getElementById(tableMap[selectedValue]);

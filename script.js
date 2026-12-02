@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // Map dropdown values to table IDs
     const tableMap = {
         norm: "normTable",        // dropdown value "sword" → table id "normTable"
-        carrot: "carrotSwordTable",
+        carrot: "carrotTable",
         turkey: "turkeyTable",
         coil: "coilTable",
         katana: "katanaTable",

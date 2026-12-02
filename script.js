@@ -13,10 +13,11 @@ function show() {
 }
 
 const selectElement = document.getElementById("swordSelect");
+const tables = document.qeurySelectorAll("table")
+
 selectElement.addEventListener("change", function() {
-    document.qeurySelectorAll("table").forEach(table => {
-        table.classList.add("hidden");
-    });
+    tables.forEach(table => 
+        table.classList.add("hidden"));
     const selectedValue = this.value;
     if (selectedValue) {
         document.getElementById(selectedValue + "table").classList.remove("hidden");

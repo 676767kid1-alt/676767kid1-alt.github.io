@@ -13,16 +13,26 @@ function show() {
 }
 
 document.addEventListener("DOMContentLoaded", function() {
-    const selectElement = document.getElementById('swordSelect');
-    const tables = document.querySelectorAll('table');
+    const selectElement = document.getElementById("swordSelect");
+    const tables = document.querySelectorAll("#tablesContainer table");
 
-    selectElement.addEventListener('change', function() {
-        tables.forEach(table => table.classList.add('hidden'));
+    // Map dropdown values to table IDs
+    const tableMap = {
+        norm: "normTable",        // dropdown value "sword" → table id "normTable"
+        carrot: "carrotSwordTable",
+        turkey: "turkeyTable",
+        coil: "coilTable",
+        katana: "katanaTable",
+        obby: "obbyTable"
+    };
+
+    selectElement.addEventListener("change", function() {
+        tables.forEach(table => table.classList.add("hidden"));
         const selectedValue = this.value;
-        if (selectedValue) {
-            const tableToShow = document.getElementById(selectedValue + 'Table');
+        if (selectedValue && tableMap[selectedValue]) {
+            const tableToShow = document.getElementById(tableMap[selectedValue]);
             if (tableToShow) {
-                tableToShow.classList.remove('hidden');
+                tableToShow.classList.remove("hidden");
             }
         }
     });

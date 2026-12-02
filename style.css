@@ -60,3 +60,7 @@ tr:hover {
   color: red;
   text-align: left;
 }
+
+.hidden {
+  display: none;
+}

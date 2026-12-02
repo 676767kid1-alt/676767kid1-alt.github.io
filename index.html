@@ -1,9 +1,122 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>UPDATING...</title>
+        <title>MY WIKI</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <h1>pls get out</h1>
+        <h1>GAME WIKI</h1>
+        <p>hi heres a cat pic</p>
+        <img src="https://images.pexels.com/photos/30002393/pexels-photo-30002393.jpeg" width="100" height="100">
+        <a class=btn onclick="page()">Try out my game</a>
+        <select id="swordSelect">
+            <option value="">-- Select a sword --</option>
+            <option value="norm">sword</option>
+            <option value="carrot">carrot sword</option>
+            <option value="turkey">turkey leg</option>
+            <option value="coil">coil sword</option>
+            <option value="katana">katana</option>
+            <option value="obby">obby sword</option>
+        </select>
+        <table id="normTable" class="hidden">
+            <tr>
+                <th>sword name</th>
+                <th>total dmg</th>
+                <th>powers</th>
+                <th>how to obtain</th>
+                <th>how to get ultimate</th>
+            </tr>
+            <tr>
+                <td>sword</td>
+                <td>5+10+30</td>
+                <td>passive dmg, lunge, dash</td>
+                <td>none</td>
+                <td>none</td>
+            </tr>
+        </table>
+        <table id="carrotTable" class="hidden">
+            <tr>
+                <th>sword name</th>
+                <th>total dmg</th>
+                <th>powers</th>
+                <th>how to obtain</th>
+                <th>how to get ultimate</th>
+            </tr>
+            <tr>
+                <td>carrot sword</td>
+                <td>15</td>
+                <td>landmine garden</td>
+                <td>none</td>
+                <td>none</td>
+            </tr>
+        </table>
+        <table id="turkeyTable" class="hidden">
+            <tr>
+                <th>sword name</th>
+                <th>total dmg</th>
+                <th>powers</th>
+                <th>how to obtain</th>
+                <th>how to get ultimate</th>
+            </tr>
+            <tr>
+		<td>turkey leg</td>
+		<td>15</td>
+		<td>eat</td>
+		<td>killing the turkey mob</td>
+		<td>none</td>
+	    </tr>
+        </table>
+	<table id="coilTable">
+            <tr>
+                <th>sword name</th>
+                <th>total dmg</th>
+                <th>powers</th>
+                <th>how to obtain</th>
+                <th>how to get ultimate</th>
+            </tr>
+            <tr>
+		<td>coil sword</td>
+		<td>10</td>
+		<td>speed, gravity</td>
+		<td>none</td>
+		<td>none</td>
+	    </tr>
+        </table>
+	<table id="katanaTable">
+            <tr>
+                <th>sword name</th>
+                <th>total dmg</th>
+                <th>powers</th>
+                <th>how to obtain</th>
+                <th>how to get ultimate</th>
+            </tr>
+            <tr>
+		<td>katana</td>
+		<td>15+30+100</td>
+		<td>slice dash, ultimate slice</td>
+		<td>none</td>
+		<td>use slice dash 10 times/hit 3 targets at once with slice dash</td>
+	    </tr>
+        </table>
+	<table id="obbyTable">
+            <tr>
+                <th>sword name</th>
+                <th>total dmg</th>
+                <th>powers</th>
+                <th>how to obtain</th>
+                <th>how to get ultimate</th>
+            </tr>
+            <tr>
+		<td>obby sword</td>
+		<td>15</td>
+		<td>obby</td>
+		<td>none</td>
+		<td>none</td>
+	    </tr>
+        </table>
+        <a class="btn" onclick="show()">Click me</a>
+
+        <script src="script.js"></script>
+        <p style="display: none;" id="show">BOO</p>
     </body>
 </html>
